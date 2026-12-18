@@ -1,10 +1,10 @@
 {
- "version": "2026.12.18-1",
+ "version": "2026.12.18-2",
  "date": "2026-12-18",
  "min_extension": "1.6.0",
  "rules": {
   "file": "rules.json",
-  "sha": "0cf9772ae6cf592b5d5a5addd6b15c575298964a6522ed20c1f6fb1d3762c165"
+  "sha": "5f783f8ebc61210cc02c7e8d815acdbdbfd8cb78706978befadd20eb836a3c9c"
  },
  "npa": [
   {
